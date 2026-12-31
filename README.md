@@ -52,7 +52,9 @@ Live only: Pan's Mixer and its exports don't include it. Slices sent from the Sa
 
 ## Changing things
 
-- Edit `src/` and `docs/manual.*.html`, then `node build.mjs` writes `main.js` (Pan installs a single file per plug-in, and the audio thread loads the same file).
-- `python docs/print.py` prints the PDFs. `python tools/release.py` makes `pan-live.zip` and shows its checksum and registry entry.
+The code is in [`plugin/`](plugin): run the commands from there. The manual is in [`docs/`](docs).
+
+- Edit `src/` and `../docs/manual.*.html`, then `node build.mjs` writes `main.js` (Pan installs a single file per plug-in, and the audio thread loads the same file).
+- `python ../docs/print.py` prints the PDFs. `python tools/release.py` makes `pan-live.zip` and shows its checksum and registry entry.
 - `python test/smoke.py <kitchen-suite folder> [screenshot name]` checks everything inside a real Pan, and `test/stress.py` plays a long set. Both need Playwright.
 - It uses some of Pan's own modules (`project`, `layout`, `media`, `kits`, `mixer`, `audio/engine`, `audio/shared`), which are not part of the documented plug-in API.
