@@ -18,7 +18,7 @@ Clips and scenes for concerts, two decks for DJ sets, and a quick sampler.
 
 <br>
 
-<img src="docs/img/dj.jpg" alt="Two decks and a mixer, in sync">
+<img src="docs/img/preview.webp" alt="DJ / Live: two decks in sync, and a grid of clips and scenes">
 
 </div>
 
