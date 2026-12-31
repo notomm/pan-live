@@ -1,0 +1,13 @@
+{
+  "id": "pan-live",
+  "name": "DJ / Live",
+  "version": "0.9.0",
+  "description": "A workspace for playing live, with three views: Live, a grid of clips and scenes with a setlist for concerts and backing tracks; DJ, two decks and a mixer with sync, key lock, hot cues, loops and effects; and Sampler, which cuts any sound into slices to play on pads or send to Pan's tracks and kits. Works with MIDI controllers. Live only: exports include just what you send to Pan's Mixer or a kit.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later",
+  "main": "main.js",
+  "apps": ["pan"],
+  "repository": "notomm/pan-live",
+  "min_app_version": "1.0.0-beta.9",
+  "languages": ["en", "it"]
+}

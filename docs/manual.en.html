@@ -1,0 +1,48 @@
+<h1>DJ / Live for Pan</h1>
+<p>A workspace for playing live. It has three views of the same set: <a href="#live">Live</a> for concerts and backing tracks, <a href="#dj">DJ</a> for mixing songs, and <a href="#sampler">Sampler</a> for cutting sounds into slices. They can all play at once. Switch with the tabs at the top left, or with <kbd>Tab</kbd>.</p>
+
+<h2 id="live">Live</h2>
+<figure><img src="img/live.jpg" alt="The Live view: setlist on the left, tracks in rows, scenes in columns"></figure>
+<p>A <b>track</b> plays one clip at a time. A <b>scene</b> is a set of clips that start together, like the verse or the chorus. A <b>song</b> has its own scenes and tempo, and the songs make the <b>setlist</b>.</p>
+<h3>Prepare a concert</h3>
+<ol><li>Click <b>Add song</b> for each song. Double-click a song to name it and set its tempo; drag songs to reorder them.</li>
+<li>Drop all the stems of a song together on its name. They line up on one track each and start together.</li>
+<li>Click the line under the scene's name and choose <b>When its clips end</b>, then <b>go to the next scene</b> to run into the next song, or <b>stop</b> to talk to the audience.</li>
+<li>On stage, press <kbd>Enter</kbd> (or a page-turner pedal) to start what <b>Play next</b> shows.</li></ol>
+<h3>Play with loops</h3>
+<p>Click a clip or a scene to launch it. It waits for the point you choose in the menu next to <b>Tap</b> (normally the next bar), so it is always in time. Launching a scene stops the tracks that have nothing in it. Drag clips to move them, with <kbd>Alt</kbd> to copy. If Pan read a loop's tempo wrong, right-click it.</p>
+<p><b>Rows</b> puts tracks in rows, like Logic's Live Loops. Click it for <b>Columns</b>, like Ableton Live. <b>Key lock</b> keeps the pitch when you change the tempo; it applies from the next launch.</p>
+<table><tr><th>Key</th><th>What it does</th></tr><tr><td><kbd>Space</kbd></td><td>Start or stop everything</td></tr><tr><td><kbd>Enter</kbd> or <kbd>Page Down</kbd></td><td>Launch the next scene</td></tr><tr><td>Arrows, <kbd>Page Up</kbd></td><td>Choose a scene</td></tr><tr><td><kbd>F</kbd></td><td>Fade out, then stop</td></tr><tr><td><kbd>Backspace</kbd></td><td>Stop the clips in time</td></tr></table>
+
+<h2 id="dj">DJ</h2>
+<figure><img src="img/dj.jpg" alt="The DJ view: two waves on top, two decks with a mixer between them, and the list of tracks"></figure>
+<p>Add songs to the list at the bottom, or drop them on a deck. Pan finds the tempo and the beats of the whole song. If they are wrong, right-click the song: change the tempo, or stop the deck on a beat and choose <b>Put beat 1 here</b>.</p>
+<h3>Your first mix</h3>
+<ol><li>Load a song on each deck and play deck 1.</li><li>Press <b>SYNC</b> on deck 2, move the crossfader to the left, then play deck 2. It starts on the beat.</li><li>Turn <b>LOW</b> down on deck 2, bring the crossfader to the middle, then swap the basses: LOW up on deck 2, down on deck 1.</li><li>Finish the crossfade.</li></ol>
+<h3>The controls</h3>
+<table><tr><td><b>CUE</b></td><td>While playing: back to the cue point and stop. When stopped: sets the cue here, or plays from it while you hold.</td></tr><tr><td><b>Pads 1 to 8</b></td><td>Hot cues. Click an empty one to set it, click again to jump there. Right-click clears it.</td></tr><tr><td><b>Jog wheel</b></td><td>Drag the middle to scratch, the edge to nudge.</td></tr><tr><td><b>½ to 16</b></td><td>Loop that many beats. Click again to leave.</td></tr><tr><td><b>SYNC</b></td><td>Follows the other deck, or the Live view when only that is playing.</td></tr><tr><td><b>KEY</b></td><td>Key lock: the tempo fader doesn't change the pitch.</td></tr><tr><td><b>HI, MID, LOW</b></td><td>Turn a knob all the way down, or click its button, to remove that band.</td></tr><tr><td><b>Filter</b></td><td>Left cuts the highs, right cuts the lows.</td></tr><tr><td><b>Quantize</b></td><td>Cues, loops and jumps stay on the beat.</td></tr></table>
+<h3>Headphones</h3>
+<p>The headphones button at the top chooses where you listen before bringing a song in. <b>Split cable</b> works on any computer with a DJ splitter cable: left is your headphones, right is the speakers, both in mono. <b>Outputs 3 and 4</b> needs an audio interface with four outputs. Then press the headphones button of a deck.</p>
+<table><tr><th>Key</th><th>Deck 1</th><th>Deck 2</th></tr><tr><td>Play, cue, sync</td><td><kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd></td><td><kbd>P</kbd> <kbd>O</kbd> <kbd>I</kbd></td></tr><tr><td>Hot cues 1 to 4</td><td><kbd>1</kbd> to <kbd>4</kbd></td><td><kbd>7</kbd> to <kbd>0</kbd></td></tr><tr><td>Crossfader</td><td><kbd>←</kbd></td><td><kbd>→</kbd></td></tr></table>
+
+<h2 id="sampler">Sampler</h2>
+<figure><img src="img/sampler.jpg" alt="The Sampler: a drum break cut into 16 slices, sixteen pads and the edits of one slice"></figure>
+<p>Drop a sound and Pan cuts it where each hit starts. <b>Cut at</b> can also use beats or equal parts. Drag a marker to move it, double-click to add one, and press <kbd>Delete</kbd> to join a slice to the one before. Drag the dotted line at the end of a slice to trim it.</p>
+<p>Play the slices with the mouse, the keyboard (from <kbd>Z</kbd> up to <kbd>4</kbd>, in the shape of the pads) or a MIDI controller, from note 36 up. Each slice has its own pitch, length, volume and fades, and can be reversed or normalized. Turn off <b>Pitch keeps length</b> for the sound of an old sampler, often better on drums.</p>
+<h3>Send slices to your music and games</h3>
+<table><tr><td><b>MIDI track</b></td><td>Plays the slices in Pan's Mixer, at the project's tempo. Move its notes to make a new beat. It needs this plug-in.</td></tr><tr><td><b>Audio clips</b></td><td>The same slices as ordinary clips. They work without the plug-in.</td></tr><tr><td><b>Open kit</b></td><td>To export them for a game.</td></tr><tr><td><b>Live</b></td><td>One slice as a clip.</td></tr></table>
+<p>Sending makes a finished copy: later edits in the Sampler don't change it.</p>
+
+<h2 id="midi">MIDI controllers</h2>
+<figure><img src="img/learn.jpg" alt="Learn mode: controls that can be linked have a dashed outline, linked ones a solid outline"></figure>
+<ol><li>Connect the controller and click <b>MIDI</b> at the top.</li><li>Click a control on the screen, then move a knob or press a pad on the controller.</li><li>Do the same for the others, then click <b>Done</b>.</li></ol>
+<p>The links work in every project. Tracks and scenes are linked by their place, so "first scene" stays the first scene in every song. Knobs and faders wait until they reach the value on the screen, so nothing jumps. Right-click a control in learn mode to remove its link.</p>
+
+<h2 id="stage">Before going on stage</h2>
+<ul><li><b>Save the project.</b> Pan doesn't autosave while something plays, because that would freeze the screen for a moment; it does so after you stop.</li>
+<li><b>Check the memory.</b> Pan keeps every song open: about 20 MB per minute for each stereo file, and up to twice that while playing. Ten songs of four minutes with two stems each used about 2.4 GB. If a set is too big, mix the stems you don't need to control into one file.</li>
+<li><b>Use MP3 or FLAC for long songs.</b> They play the same, and saving is much faster than with WAV.</li>
+<li><b>Try the whole set once</b> on the computer and audio interface you will use.</li></ul>
+
+<h2 id="good">Good to know</h2>
+<ul><li>While something plays, faders, mutes, tempo and cues are not undo steps. Undo works for them when everything is stopped.</li><li>The music keeps playing when you open another tab of Pan. A dot on the DJ / Live tab shows it.</li><li>It has its own mixer: Pan's Mixer and its exports don't include it.</li><li>VST plug-ins can't run live, because Pan renders them first.</li><li>Without the plug-in, the project opens in the Mixer and the live set stays in the file.</li></ul>
