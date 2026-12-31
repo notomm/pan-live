@@ -22,6 +22,11 @@ Clips and scenes for concerts, two decks for DJ sets, and a quick sampler.
 
 </div>
 
+## Video
+
+https://github.com/user-attachments/assets/bed764a8-7d47-4b59-93d9-65a91733f91b
+
+
 <br>
 
 > [!NOTE]
